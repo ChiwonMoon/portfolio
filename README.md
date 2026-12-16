@@ -28,7 +28,7 @@
 | # | 프로젝트 | 기간 | 핵심 |
 |:-:|---|---|---|
 | 1 | [표준 구조물 설계 자동화 소프트웨어 신규 개발](projects/01-new-design-product.md) | 2023 ~ 현재 | 착수 17개월 만에 1.0 출시 |
-| 2 | [구조 설계 데이터에서 BIM 3D 모델 자동 생성](projects/02-bim-3d-model-generation.md) | 2021 ~ 현재 | 콘크리트 형상·철근 3D |
+| 2 | [구조 설계 데이터에서 BIM 3D 모델 자동 생성](projects/02-bim-3d-model-generation.md) | 2021 ~ 2024 | 콘크리트 형상·철근 3D |
 | 3 | [여러 설계 제품의 수량산출 공종 확장과 결함 대응](projects/03-quantity-multi-product.md) | 2019 ~ 현재 | 공종 추가, 결함 원인 분석 |
 | 4 | [국가설계기준 개정과 한계상태설계법 대응](projects/04-design-code-revision.md) | 2019 ~ 2023 | 7개 제품 기준 반영 |
 | 5 | [말뚝기초 설계검토와 현장타설말뚝 다제품 적용](projects/05-pile-foundation-review.md) | 2019, 이후 제품별 확장 | 말뚝 3종 × 설계법 3가지, 7개 제품 입력·도면·수량 확장 |
