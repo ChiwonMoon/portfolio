@@ -19,7 +19,7 @@
 ## 기술 스택
 | 분류 | 기술 |
 |---|---|
-| 언어 | C++ (실무 C++14, 개인 프로젝트 C++20) |
+| 언어 | C++ (실무 C++14, 개인 프로젝트 C++20), Python (코드 분석 검증 도구) |
 | 데스크톱 | MFC, STL, Visual Studio 2019, Qt 6 (개인 프로젝트) |
 | 도메인 | 구조설계 기준(KDS, 한계상태설계법), 배근, 수량산출, CAD 도면, BIM |
 | 협업 | Git(SourceTree), Jira, Jenkins(CI 빌드) |
@@ -34,6 +34,7 @@
 | 5 | [말뚝기초 설계검토와 현장타설말뚝 다제품 적용](projects/05-pile-foundation-review.md) | 2019, 이후 제품별 확장 | 말뚝 3종 × 설계법 3가지, 7개 제품 입력·도면·수량 확장 |
 | 6 | [구조설계 소프트웨어 고객 기술지원과 결함 대응](projects/06-customer-technical-support.md) | 2019 ~ 현재 | 결함 처리 중앙값 0.9일, 7일 내 99% |
 | 7 | [CAD 도면 출력 품질 개선](projects/07-drawing-output-quality.md) | 2019 ~ 현재 | 도면 결함 228건, 원인별 분류와 수정 |
+| 8 | [AI 대량 코드 분석의 품질 검증 파이프라인 (CodeAtlas)](projects/08-ai-code-analysis-verification.md) | 2026 ~ 현재 | AI 분석 기록 2.9만 건 중 45% 발행 전 차단 |
 
 ## 개인 프로젝트
 | 프로젝트 | 내용 | 링크 |
