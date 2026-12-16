@@ -1,0 +1,27 @@
+# OS·편집기
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# 원자료·초안은 올리지 않는다 (회사 정보가 섞일 수 있음)
+_private/
+drafts/
+*.raw.md
+
+# 사내 문서 형식이 실수로 섞이는 것 방지
+*.xlsx
+*.docx
+*.pptx
+*.pdf
+
+# 예제 코드 빌드 산출물
+samples/**/build/
+samples/**/out/
+samples/**/bin/
+samples/**/obj/
+samples/**/*.exe
+samples/**/*.obj
+samples/**/*.pdb
